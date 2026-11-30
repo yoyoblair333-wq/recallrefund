@@ -1,0 +1,10 @@
+{
+  "name": "recallrefund-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "RecallRefund static web app: reads the live studionet contracts and runs the refund flow with per-browser testnet burner keys.",
+  "scripts": { "build": "node build.mjs" },
+  "dependencies": { "genlayer-js": "1.1.8" },
+  "devDependencies": { "esbuild": "0.25.11" }
+}

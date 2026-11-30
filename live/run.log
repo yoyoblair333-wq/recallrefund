@@ -1,0 +1,22 @@
+[send] deploy_recall_refund
+  0x33680f4c356ced8667b90a829026ad4a3d99391a031de8a489a574c4ca47ed99 decided/accepted MAJORITY_AGREE exec=SUCCESS votes=['agree', 'agree', 'agree', 'agree', 'idle'] err=None
+[send] create_pool
+  0x3d98d412e711ddb78eda5de3a396ae787358cbf13ebf1f2cfcf522b8b983bec0 decided/accepted MAJORITY_AGREE exec=SUCCESS votes=['agree', 'agree', 'agree', 'idle', 'idle'] err=None
+[send] cover_bed_rails_HC030-3
+  0x8a50374f5bc0bbd5afe2eaa1a6a1360bf460d3f508f3c65ec6c0b0447b87ff40 decided/accepted MAJORITY_AGREE exec=SUCCESS votes=['agree', 'agree', 'agree', 'idle', 'idle'] err=None
+[send] cover_detector_KH158
+  0xe87fe2f410a17634f85fe13ad3f6f0628af3ca82ff3bd3b3c50379b1eda3d096 decided/accepted MAJORITY_AGREE exec=SUCCESS votes=['agree', 'agree', 'agree', 'agree', 'idle'] err=None
+[send] cover_bed_rails_XT016
+  0xd7c65c3525cf60439b3c8cbfe9c4e29a57566dc91a74deab5e4cd535522370d0 decided/accepted MAJORITY_AGREE exec=SUCCESS votes=['agree', 'agree', 'agree', 'idle', 'idle'] err=None
+[send] cover_over_funds_must_revert
+  0x877fbfc7751da78804258c73d7b02e6494b5777a6e9c02c4ec842203bd4a1843 decided/accepted MAJORITY_AGREE exec=ERROR votes=['agree', 'agree', 'agree', 'idle', 'idle'] err=[EXPECTED] pool cannot fully fund this coverage (unreserved 500000000000000000)
+[send] claim_HC030-3_refund
+  0x913299347b28459548927da49fee068b51753c26ca4e33d9b661f012cfdb6263 decided/accepted MAJORITY_AGREE exec=SUCCESS votes=['agree', 'agree', 'agree', 'idle', 'idle'] err=None
+[send] claim_KH158_replace_must_revert
+  0xe48c56dd5cab9bff219769ec2bc5ffd2b40d4e44d395748987cece15c3cf1d77 decided/accepted MAJORITY_AGREE exec=ERROR votes=['agree', 'agree', 'agree', 'idle', 'idle'] err=[EXPECTED] recalled, but the official remedy is REPLACE; this pool pays refunds only
+[send] claim_XT016_not_listed_must_revert
+  0x1932c33096f64d7bd20b8ecffdf67feb4b2c16b2913c49c3f52a0c47aef6268c decided/accepted MAJORITY_AGREE exec=ERROR votes=['agree', 'agree', 'agree', 'agree', 'idle'] err=[EXPECTED] the notice is a recall, but this model is not listed on it
+[send] withdraw_reserved_must_revert
+  0x78b36c933bc67c3c6a5841d03dd6e8845d987b9f1195aa3b104c69ae65a010ed decided/accepted MAJORITY_AGREE exec=ERROR votes=['agree', 'agree', 'agree', 'idle', 'idle'] err=[EXPECTED] amount exceeds unreserved funds (500000000000000000)
+[send] buyer_withdraw
+  0xe14d8bd6083835e3444a68453d5ed496c0e2b2831d72c08f6dc6102180ad6469 canceled/None NO_MAJORITY exec=SUCCESS votes=[] err=None
