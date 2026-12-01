@@ -46,7 +46,7 @@ async function fund(addr) {
     body: JSON.stringify({ jsonrpc: "2.0", id: 1, method: "sim_fundAccount", params: [addr, 10 * 1e18] }) }).catch(() => {});
 }
 
-async function send(role, fn, args, label, value = 0n) {
+async function send(role, fn, args, label, value = 0n, address = CONTRACT) {
   if (!who.seller) keys();
   const { account, client } = who[role];
   const log = $("log");
@@ -54,7 +54,7 @@ async function send(role, fn, args, label, value = 0n) {
   await fund(account.address);
   log.textContent = `${label}: sending…`;
   try {
-    const hash = await client.writeContract({ address: CONTRACT, functionName: fn, args, value });
+    const hash = await client.writeContract({ address, functionName: fn, args, value });
     log.innerHTML = `${esc(label)}: tx sent, waiting for validators…`;
     const r = await client.waitForTransactionReceipt({ hash, status: "ACCEPTED", interval: 4000, retries: 200 });
     const lr = r?.consensus_data?.leader_receipt?.[0] || {};
@@ -92,6 +92,7 @@ $("cover").addEventListener("click", () => {
   if (!who.seller) keys();
   send("seller", "cover", [Number($("pool").value), who.buyer.account.address, Number($("entry").value), toWei($("amt").value), 365], "cover sale");
 });
+$("recheck").addEventListener("click", () => send("buyer", "check", [Number($("entry").value)], `RecallWatch check of entry ${$("entry").value}`, 0n, RECALL_WATCH));
 $("claim").addEventListener("click", () => send("buyer", "claim", [Number($("sale").value)], "claim"));
 $("withdraw").addEventListener("click", () => send("buyer", "withdraw", [], "withdraw"));
 document.addEventListener("click", (ev) => {

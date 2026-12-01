@@ -73,7 +73,7 @@ The tests cover:
 
 - **The seller decides what to cover.** RecallRefund guarantees that covered sales are funded and paid by rule. It does not discover purchases by itself.
 - **Refund remedies only.** Replacement and repair remedies are left to the manufacturer; a pool for those would need a price for "a replacement".
-- **Freshness is enforced, not triggered.** If the RecallWatch reading is stale, the claimant (or anyone) calls `check` on RecallWatch first, then `claim`.
+- **Freshness is enforced, not triggered.** If the RecallWatch reading is older than 72 h, the claimant (or anyone) calls `check` on RecallWatch first, then `claim`. The web app has a **Refresh RecallWatch reading** button for this.
 
 ## License
 
