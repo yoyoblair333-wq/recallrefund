@@ -4,7 +4,7 @@
 
 - Live app: https://yoyoblair333-wq.github.io/recallrefund/
 - Live contract (studionet): [`0x2144605B068Fc56D71A0b07811D7034EA9B0c3C5`](https://explorer-studio.genlayer.com/address/0x2144605B068Fc56D71A0b07811D7034EA9B0c3C5)
-- Reads the live **RecallWatch** contract: [`0xC651Fd87A826f64BCc2aa55c451D479E228709F3`](https://explorer-studio.genlayer.com/address/0xC651Fd87A826f64BCc2aa55c451D479E228709F3) ([source](https://github.com/yoyoblair333-wq/recallwatch))
+- Reads the live **RecallWatch** contract: [`0xC651Fd87A826f64BCc2aa55c451D479E228709F3`](https://explorer-studio.genlayer.com/address/0xC651Fd87A826f64BCc2aa55c451D479E228709F3) ([source in this repo: `contracts/recall_watch.py`](contracts/recall_watch.py); also at [recallwatch](https://github.com/yoyoblair333-wq/recallwatch))
 - Every transaction of the live run: [docs/LIVE_EVIDENCE.md](docs/LIVE_EVIDENCE.md)
 
 ## The problem
